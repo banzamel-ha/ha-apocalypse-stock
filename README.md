@@ -3,13 +3,13 @@
 # Apocalypse Stock
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
-[![GitHub release](https://img.shields.io/github/release/banzamel/apocalypse-stock.svg)](https://github.com/banzamel/apocalypse-stock/releases)
+[![GitHub release](https://img.shields.io/github/release/banzamel-ha/ha-apocalypse-stock.svg)](https://github.com/banzamel-ha/ha-apocalypse-stock/releases)
 
 Home Assistant integration + dashboard card for tracking emergency food supplies: quantities, expiry dates and calories. Add products by scanning a barcode with your phone.
 
 ## Install
 
-1. HACS → ⋮ → **Custom repositories** → add `https://github.com/Banzamel/apocalypse-stock` as **Integration**
+1. HACS → ⋮ → **Custom repositories** → add `https://github.com/banzamel-ha/ha-apocalypse-stock` as **Integration**
 2. Search **Apocalypse Stock** in HACS → **Download** → restart Home Assistant
 3. Settings → Devices & Services → **Add Integration** → **Apocalypse Stock**
 4. Edit a dashboard → **Add card** → **Apocalypse Stock Card**
@@ -76,7 +76,7 @@ automation:
 - Data is stored in `/config/.storage/apocalypse_stock.storage` — back it up, it survives updates and reinstalls.
 - Card not showing after an update? Refresh with Ctrl+Shift+R (in the mobile app: Settings → Companion App → Debugging → Reset frontend cache).
 - Card and UI are in English and Polish (follows your Home Assistant language).
-- Changes in each version: [Releases](https://github.com/banzamel/apocalypse-stock/releases).
+- Changes in each version: [Releases](https://github.com/banzamel-ha/ha-apocalypse-stock/releases).
 
 ## License
 

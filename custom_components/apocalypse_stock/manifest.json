@@ -11,8 +11,8 @@
   "dependencies": [
     "http"
   ],
-  "documentation": "https://github.com/Banzamel/apocalypse-stock",
+  "documentation": "https://github.com/banzamel-ha/ha-apocalypse-stock",
   "iot_class": "local_push",
-  "issue_tracker": "https://github.com/Banzamel/apocalypse-stock/issues",
+  "issue_tracker": "https://github.com/banzamel-ha/ha-apocalypse-stock/issues",
   "version": "2.1.1"
 }
