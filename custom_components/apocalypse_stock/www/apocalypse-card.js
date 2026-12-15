@@ -608,21 +608,21 @@ class ApocalypseStockCard extends HTMLElement {
     // Podsumowanie całego magazynu: przeterminowane, kończące się, na ile dni wystarczy
     let expired = 0;
     let soon = 0;
-    let usableKcal = 0;
+    let stockKcal = 0; // razem z przeterminowanymi
     for (const i of this.items) {
       const st = this._expiryStatus(i);
       const hasQty = this._num(i.qty) > 0;
       if (hasQty && st === 'expired') expired++;
       if (hasQty && st === 'soon') soon++;
-      if (st !== 'expired') usableKcal += this._num(i.calories) * this._num(i.qty);
+      stockKcal += this._num(i.calories) * this._num(i.qty);
     }
     const people = this._people;
-    const days = Math.floor(usableKcal / (people * this._dailyKcal));
+    const days = Math.floor(stockKcal / (people * this._dailyKcal));
     const parts = [];
     if (this.items.length && filtered.length !== this.items.length) {
       parts.push(`<span>${this._esc(this._t('shown', filtered.length, this.items.length))}</span>`);
     }
-    if (usableKcal > 0) parts.push(`<span>${this._esc(this._t('supply', days, people))}</span>`);
+    if (stockKcal > 0) parts.push(`<span>${this._esc(this._t('supply', days, people))}</span>`);
     if (expired) parts.push(`<button class="badge expired ${this._statusFilter === 'expired' ? 'active' : ''}" data-action="status" data-status="expired">${this._esc(this._t('expiredBadge', expired))}</button>`);
     if (soon) parts.push(`<button class="badge soon ${this._statusFilter === 'soon' ? 'active' : ''}" data-action="status" data-status="soon">${this._esc(this._t('soonBadge', soon))}</button>`);
     substats.innerHTML = parts.join('');

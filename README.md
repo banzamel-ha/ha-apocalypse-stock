@@ -48,7 +48,7 @@ people: 4
 | `sensor.apocalypse_stock_calories` | total kcal |
 | `sensor.apocalypse_stock_expired` | expired products |
 | `sensor.apocalypse_stock_expiring_soon` | products expiring soon |
-| `sensor.apocalypse_stock_supply_days` | days the stock lasts |
+| `sensor.apocalypse_stock_supply_days` | days the stock lasts (expired products included) |
 
 Example — daily notification about expiring products:
 

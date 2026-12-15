@@ -115,7 +115,8 @@ class StockData:
             "usable_kcal": round(usable_kcal),
             "expired": expired,
             "expiring": expiring,
-            "supply_days": round(usable_kcal / daily_need, 1) if daily_need else None,
+            # Przeterminowane też się liczą - w kryzysie nadal nadają się do jedzenia
+            "supply_days": round(total_kcal / daily_need, 1) if daily_need else None,
         }
 
     async def async_load(self) -> None:
